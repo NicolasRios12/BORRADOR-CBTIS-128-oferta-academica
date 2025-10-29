@@ -16,6 +16,9 @@
     }
 
     body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
         background-color: var(--white);
         color: var(--quaternary);
         overflow-x: hidden;
@@ -242,6 +245,7 @@
 
     /* Contenido principal */
     main {
+        flex: 1;
         margin-top: 60px;
         padding: 20px;
         display: flex;
@@ -383,8 +387,9 @@
         background: var(--tertiary);
         color: var(--white);
         padding: 40px 0px 0;
-        margin-top: 40px;
+        margin-top: auto; /* Cambiado de 40px a auto */
         box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.2);
+        width: 100%;
     }
 
     .footer-content {
@@ -630,5 +635,428 @@ object-fit: contain;
     
     .modules-list li {
         padding: 10px;
+    }
+}
+
+
+/*Tramites:credencial_escolar.html - Jazmin*/
+.procedure-steps {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+        
+.step {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+        
+.step:hover {
+    transform: translateY(-5px);
+}
+        
+.step h3 {
+    color: var(--primary);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 5px;
+}
+        
+.step p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+        
+.step ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+        
+.step li {
+    margin-bottom: 8px;
+}
+        
+.note {
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+/*Tramites: justificante_falta.html - Jazmin*/
+.step ol, .step ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+        
+.required-docs {
+    background-color: #d1ecf1;
+    border-left: 4px solid #17a2b8;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+/*Tramites:constancia.html - Jazmin*/
+.types-constancy {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+        
+.constancy-type {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+    padding: 15px;
+    background: var(--secondary);
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/*Tramites:titulacion.html - Jazmin*/
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 40px auto;
+}
+        
+.timeline-item {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid var(--primary);
+}
+        
+.timeline-item h4 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+/*Tramites:servicio_social.html - Jazmin*/
+.important {
+    background-color: #f8d7da;
+    border-left: 4px solid #dc3545;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+        
+.requirements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+        
+.requirement-card {
+    background: var(--secondary);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+/*Tramites:recursamiento.html - Jazmin*/
+.comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 30px 0;
+}
+        
+.option {
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.8);
+}
+        
+.extraordinary {
+    border-left: 4px solid #28a745;
+}
+        
+.recurso {
+    border-left: 4px solid #dc3545;
+}
+        
+@media (max-width: 768px) {
+    .comparison {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*Agregado por Andrea*/
+/* === ESTILOS PARA HORARIOS === */
+.horarios-selector {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.horarios-selector select {
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid var(--bright-tertiary);
+    background: var(--bright-white);
+    color: var(--bright-quaternary);
+    font-size: 1rem;
+    min-width: 200px;
+    transition: all 0.3s ease;
+}
+
+.horarios-selector select:focus {
+    outline: none;
+    border-color: var(--bright-primary);
+    box-shadow: 0 0 8px rgba(162, 34, 69, 0.3);
+}
+
+.horario-content {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+}
+
+/* Tabla de horarios */
+.horario-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.horario-table th {
+    background-color: var(--bright-primary);
+    color: white;
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.horario-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.horario-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* === ESTILOS PARA RESULTADOS === */
+.file-viewer-container {
+    margin: 20px 0;
+}
+
+.file-viewer {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+    border: 2px dashed var(--bright-tertiary);
+}
+
+.file-placeholder {
+    text-align: center;
+}
+
+.file-preview {
+    margin-top: 15px;
+}
+
+.info-box {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border-left: 4px solid var(--bright-primary);
+}
+
+.info-box h4 {
+    color: var(--bright-primary);
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    margin-bottom: 8px;
+    padding-left: 10px;
+}
+
+/* === ESTILOS PARA FICHA DE INSCRIPCIÓN === */
+.document-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.document-content li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.document-content li::before {
+    content: "•";
+    color: var(--bright-primary);
+    font-weight: bold;
+    position: absolute;
+    left: 10px;
+}
+
+.document-link {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--bright-primary);
+    color: var(--bright-white);
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 10px 5px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.document-link:hover {
+    background: var(--bright-secondary);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.document-link.large {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+}
+
+/* === ESTILOS PARA GUÍA DE ESTUDIO === */
+.download-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.download-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 2px solid var(--bright-primary);
+    max-width: 400px;
+    width: 100%;
+}
+
+.file-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.download-box h4 {
+    color: var(--bright-primary);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.download-box p {
+    color: var(--bright-quaternary);
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* === ESTILOS PARA UBICACIÓN === */
+.ubicacion-vertical .sub-boxes {
+    flex-direction: column;
+    align-items: center;
+}
+
+.ubicacion-vertical .sub-box {
+    width: 90%;
+    max-width: 600px;
+    margin: 15px 0;
+}
+
+.map-container {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin: 15px 0;
+}
+
+.croquis-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.tour-link {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--bright-secondary);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.tour-link:hover {
+    background: var(--bright-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* === ESTILOS RESPONSIVOS ADICIONALES === */
+@media (max-width: 768px) {
+    .horarios-selector {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .horarios-selector select {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .document-link {
+        display: block;
+        margin: 10px 0;
+        text-align: center;
+    }
+    
+    .download-box {
+        margin: 0 10px;
+        padding: 20px;
+    }
+    
+    .map-container iframe {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .horario-table {
+        font-size: 0.9rem;
+    }
+    
+    .horario-table th,
+    .horario-table td {
+        padding: 8px 5px;
+    }
+    
+    .document-link {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .download-box {
+        padding: 15px;
     }
 }
